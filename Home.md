@@ -4,5 +4,12 @@
 2. Finalized the topology of the test network
 
 ## Week 2
-1. Created the test bed for evaluation
+1. Created the testbed for evaluation
 2. Created script to generate graphs for visual comparison
+
+## Week 3
+1. Created testbed with reverse flow
+
+## Week 4
+1. Created another testbed with the reverse flow and inspired by the work of [https://web.cs.wpi.edu/~rek/Adv_Nets/Papers/Westwood_ns3.pdf].
+2. Obtained Results that complied with the behaviour with the TCP Westwood and TCP Westwood+ And visualised them by creating graphs of Throughputs and Delays in different scenarios.
