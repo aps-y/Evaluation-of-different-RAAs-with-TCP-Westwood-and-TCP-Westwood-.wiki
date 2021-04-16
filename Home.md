@@ -13,3 +13,8 @@
 ## Week 4
 1. Created another testbed with the reverse flow and inspired by the work of [this paper](https://web.cs.wpi.edu/~rek/Adv_Nets/Papers/Westwood_ns3.pdf).
 2. Obtained Results that complied with the behaviour with the TCP Westwood and TCP Westwood+ And visualised them by creating graphs of Throughputs and Delays in different scenarios.
+
+## Week 5
+1. Added rng mechanism in the testbed to get different results by running testbed multiple times.
+2. Ran the testbed for 100 seconds for the combinations of each TCP and RAA.
+3. Generated graphs for these experiments.
